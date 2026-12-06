@@ -202,4 +202,4 @@ Recommended Products:
 
 This project follows a bottom-up learning approach, starting with Python-based embedding generation and gradually progressing towards vector databases, semantic retrieval, GenAI integration, and AI agents.
 
-**Goal:** Understand and
+**Goal:** Understand and build an industry-oriented AI-powered backend application using Python.
